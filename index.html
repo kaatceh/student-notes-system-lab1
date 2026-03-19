@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Notes System</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <div class="logo">Student Notes</div>
+
+      <button class="burger" id="burger" aria-label="Відкрити меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link">Головна</a>
+        <a href="#notes" class="nav__link">Нотатки</a>
+        <a href="#features" class="nav__link">Можливості</a>
+        <a href="#contacts" class="nav__link">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <h1 class="hero__title">Student Notes System</h1>
+        <p class="hero__text">
+          Адаптивний web-застосунок для зручного керування студентськими нотатками.
+        </p>
+        <a href="#notes" class="button">Переглянути нотатки</a>
+      </div>
+    </section>
+
+    <section class="notes" id="notes">
+      <div class="container">
+        <h2 class="section-title">Мої нотатки</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3 class="card__title">Лекція з веб-розробки</h3>
+            <p class="card__text">
+              Основи HTML, CSS та JavaScript. Семантичні теги, адаптивна верстка.
+            </p>
+            <button class="card__button">Детальніше</button>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">План на тиждень</h3>
+            <p class="card__text">
+              Завершити лабораторну роботу, оформити GitHub-репозиторій та README.
+            </p>
+            <button class="card__button">Детальніше</button>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Ідеї для проєкту</h3>
+            <p class="card__text">
+              Додати категорії нотаток, пошук, фільтри та авторизацію користувача.
+            </p>
+            <button class="card__button">Детальніше</button>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Нагадування</h3>
+            <p class="card__text">
+              Перевірити адаптивність сторінки для смартфона, планшета і десктопа.
+            </p>
+            <button class="card__button">Детальніше</button>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">UI-елементи</h3>
+            <p class="card__text">
+              Реалізувати бургер-меню, hover-ефекти та плавну анімацію появи карток.
+            </p>
+            <button class="card__button">Детальніше</button>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Git-коміти</h3>
+            <p class="card__text">
+              Створити логічні коміти: header, cards layout, burger menu, responsive styles.
+            </p>
+            <button class="card__button">Детальніше</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title">Можливості системи</h2>
+        <div class="features__list">
+          <div class="feature-item">Адаптивний інтерфейс</div>
+          <div class="feature-item">Зручна навігація</div>
+          <div class="feature-item">Сітка карток</div>
+          <div class="feature-item">Анімації та hover-ефекти</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <p>© 2026 Student Notes System</p>
+      <p>Email: studentnotes@example.com</p>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
